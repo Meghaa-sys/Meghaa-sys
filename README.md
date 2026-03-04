@@ -30,18 +30,9 @@ AI-powered event recommendation platform.
 🔹 **EcoVision**  
 AI system that detects motion in CCTV and stores meaningful events.
 
-🔹 **AI Mood Detector**  
-Detects user mood from uploaded photos and generates humorous responses.
 
 ---
 
-### 📊 GitHub Stats
-
-![Megha's GitHub stats](https://github-readme-stats.vercel.app/api?username=Meghaa-sys&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Meghaa-sys&layout=compact&theme=tokyonight)
-
----
 
 ### 🌱 Currently Learning
 
