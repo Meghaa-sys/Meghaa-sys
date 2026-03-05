@@ -31,7 +31,6 @@ AI-powered event recommendation platform.
 AI system that detects motion in CCTV and stores meaningful events.
 
 
----
 
 
 ### 🌱 Currently Learning
